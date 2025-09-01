@@ -103,7 +103,7 @@ The dashboard provides real-time information about the drive's status:
 
 ### Getting Help
 For additional support:
-- Check the [Troubleshooting Guide](troubleshooting.md)
+- Check the Troubleshooting Guide
 - Open an issue on [GitHub](https://github.com/Nsfr750/Nidec_CommanderCDE/issues)
 - Join our [Discord server](https://discord.gg/ryqNeuRYjD)
 
