@@ -53,9 +53,9 @@ python main.py
 ```
 
 ## Documentation
-- [User Guide](user_guide.md) - Complete guide to using the application
-- [Developer Guide](developer_guide.md) - Information for developers
-- [Troubleshooting](troubleshooting.md) - Common issues and solutions
+- User Guide - Complete guide to using the application
+- Developer Guide - Information for developers
+- Troubleshooting - Common issues and solutions
 
 ## License
 GNU General Public License v3.0
